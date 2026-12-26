@@ -4,7 +4,7 @@ A Python backtest of a currency carry trade: long high-yield emerging currencies
 (BRL, MXN, ZAR, INR, HUF), funded in low-yield currencies (JPY, CHF, EUR),
 from February 2007 to November 2026.
 
-**Author:** [Your name]
+**Author:** YING Céine
 
 ## Key results
 
@@ -32,7 +32,7 @@ from February 2007 to November 2026.
 Each month the portfolio holds +1/5 of each long currency and -1/3 of each funding
 currency. It is self-financed, with a gross exposure of 200%.
 
-{{img:Base strategy|figures/base_strategy.png}}
+![Base strategy](figures/base_strategy.png)
 
 | % per year, before costs | Interest | FX | Total | Volatility | Return/risk |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ currency. It is self-financed, with a gross exposure of 200%.
 | INR | 6.13 | -3.82 | 2.29 | 8.32 | 0.28 |
 | HUF | 4.32 | -2.17 | 2.15 | 10.01 | 0.21 |
 
-{{img:Carry trade by currency|figures/carry_by_currency.png}}
+![Carry trade by currency](figures/carry_by_currency.png)
 
 ## 2. Crash risk
 
@@ -58,7 +58,7 @@ currency. It is self-financed, with a gross exposure of 200%.
   0.51 in stress months (average VIX above 25): diversification weakens when it is needed.
 - The 2013 loss came with a low VIX. It was a shock on US rates, not an equity panic.
 
-{{img:Crash risk|figures/crash_risk.png}}
+![Crash risk](figures/crash_risk.png)
 
 ## 3. Volatility and momentum filters
 
@@ -69,7 +69,7 @@ currency. It is self-financed, with a gross exposure of 200%.
 Both settings were chosen before looking at the results. All signals are lagged by one
 month, and a test checks that future data does not change past volatility exposure.
 
-{{img:Filtered strategies|figures/filters.png}}
+![Filtered strategies](figures/filters.png)
 
 - Most of the improvement comes from momentum. The volatility filter adds nothing to it.
 - The Sharpe ratio improves in both halves of the sample (0.19 to 0.25, then 0.66 to 0.76).
@@ -85,7 +85,7 @@ only 2.2%, because it had already priced in the devaluation: the gap had reached
 Adding the peso to the basket (2011-2026, conservative costs) cuts the Sharpe ratio from
 0.38 to 0.22.
 
-{{img:Argentina|figures/argentina.png}}
+![Argentina](figures/argentina.png)
 
 ## 5. Selection bias: monthly ranking
 
@@ -102,7 +102,7 @@ The rule does slightly better than the fixed basket, so the results do not come 
 flattering choice of currencies. The Turkish lira was held 84% of the time and contributed
 nothing.
 
-{{img:Monthly ranking|figures/ranking.png}}
+![Monthly ranking](figures/ranking.png)
 
 ## Data and method
 
