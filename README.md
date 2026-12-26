@@ -4,7 +4,7 @@ A Python backtest of a currency carry trade: long high-yield emerging currencies
 (BRL, MXN, ZAR, INR, HUF), funded in low-yield currencies (JPY, CHF, EUR),
 from February 2007 to November 2026.
 
-**Author:** YING Céine
+**Author:** YING Céline
 
 ## Key results
 
