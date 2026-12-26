@@ -77,3 +77,8 @@ COSTS_BPS = {
 # VIX index (daily, FRED). Months with an average VIX above the limit are "stress"
 VIX_SERIES = "VIXCLS"
 VIX_STRESS_LEVEL = 25
+
+
+# Filters: values chosen before looking at the results
+VOLATILITY_WINDOW = 60  # trading days
+MOMENTUM_WINDOW = 3  # months
