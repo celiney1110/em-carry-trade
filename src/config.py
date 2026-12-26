@@ -5,6 +5,7 @@ SHORTS = ["JPY", "CHF", "EUR"]
 CASE_STUDY = "ARS"
 
 START_DATE = "2007-01-01"
+END_DATE = "2026-11-30"  # last complete month, frozen so results can be reproduced
 
 # Yahoo Finance tickers
 FX_TICKERS = {
