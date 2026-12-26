@@ -128,7 +128,7 @@ nothing.
 - **Rates are not tradable yields.** BRL and INR are mostly traded offshore through NDFs,
   whose implied yields can differ.
 - The HUF, TRY, PLN, KRW and CLP exchange rates were not checked against a second source.
-- Argentine quotes look rounded to the nearest peso before about 2018.
+- Argentine quotes look rounded to the nearest peso until mid-2023.
 - The list of 10 currencies is itself a choice and is not exhaustive.
 
 ## Run it
