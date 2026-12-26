@@ -26,3 +26,35 @@ CRISES = {
     "Taper tantrum 2013": ("2013-05-01", "2013-09-30"),
     "Covid 2020": ("2020-02-01", "2020-04-30"),
 }
+
+
+# FRED monthly interest rates, in percent per year
+RATE_SERIES = {
+    "BRL": "IRSTCI01BRM156N",
+    "MXN": "IR3TIB01MXM156N",  # 3-month: the overnight series is too low
+    "ZAR": "IRSTCI01ZAM156N",
+    "INR": "IRSTCI01INM156N",
+    "HUF": "IRSTCI01HUM156N",
+    "JPY": "IRSTCI01JPM156N",
+    "CHF": "IR3TIB01CHM156N",  # 3-month: the overnight series stops in 2024
+    "EUR": "IRSTCI01EZM156N",
+}
+
+# ECB deposit rate, used after the end of the EUR series above
+EUR_BACKUP_SERIES = "ECBDFR"
+
+
+# Maximum gap to the 5-quote median before a quote is treated as an error
+DEFAULT_SPIKE_THRESHOLD = 0.10
+SPIKE_THRESHOLDS = {"INR": 0.05, "JPY": 0.05, "CHF": 0.05, "EUR": 0.05}
+
+# FRED daily FX rates, used only to check Yahoo (no HUF series)
+FRED_FX_SERIES = {
+    "BRL": "DEXBZUS",
+    "MXN": "DEXMXUS",
+    "ZAR": "DEXSFUS",
+    "INR": "DEXINUS",
+    "JPY": "DEXJPUS",
+    "CHF": "DEXSZUS",
+    "EUR": "DEXUSEU",
+}
