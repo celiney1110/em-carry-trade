@@ -59,3 +59,16 @@ FRED_FX_SERIES = {
     "CHF": "DEXSZUS",
     "EUR": "DEXUSEU",
 }
+
+
+# Assumed cost of trading each currency against USD, in basis points (0.01%)
+COSTS_BPS = {
+    "BRL": 10,
+    "MXN": 4,
+    "ZAR": 6,
+    "INR": 6,
+    "HUF": 6,
+    "JPY": 1,
+    "CHF": 1,
+    "EUR": 1,
+}
