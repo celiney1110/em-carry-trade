@@ -87,3 +87,29 @@ MOMENTUM_WINDOW = 3  # months
 # Argentina case study: official and parallel ("blue") dollar, 30-day deposits
 ARGENTINA_API = "https://api.argentinadatos.com/v1"
 ARGENTINA_COST_BPS = 10  # same as BRL: deliberately favourable to Argentina
+
+
+
+# Wider universe for the monthly ranking: emerging currencies with an OECD
+# overnight rate on FRED since 2007, whatever their later performance
+EXTRA_TICKERS = {
+    "TRY": "TRY=X",
+    "IDR": "IDR=X",
+    "PLN": "PLN=X",
+    "KRW": "KRW=X",
+    "CLP": "CLP=X",
+}
+EXTRA_RATE_SERIES = {
+    "TRY": "IRSTCI01TRM156N",
+    "IDR": "IRSTCI01IDM156N",
+    "PLN": "IRSTCI01PLM156N",
+    "KRW": "IRSTCI01KRM156N",
+    "CLP": "IRSTCI01CLM156N",
+}
+COSTS_BPS |= {"TRY": 15, "IDR": 10, "PLN": 6, "KRW": 6, "CLP": 10}  # assumptions
+NUMBER_HELD = 5  # same number of longs as the base strategy
+
+
+# Wrong Yahoo month-end quote, replaced by the OECD end-of-period rate
+# (FRED series CCUSSP02IDM650N), in local currency per USD
+FX_CORRECTIONS = {("IDR", "2013-11-30"): 11_977}
