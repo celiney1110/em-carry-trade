@@ -72,3 +72,8 @@ COSTS_BPS = {
     "CHF": 1,
     "EUR": 1,
 }
+
+
+# VIX index (daily, FRED). Months with an average VIX above the limit are "stress"
+VIX_SERIES = "VIXCLS"
+VIX_STRESS_LEVEL = 25
