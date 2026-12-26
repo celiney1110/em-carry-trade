@@ -82,3 +82,8 @@ VIX_STRESS_LEVEL = 25
 # Filters: values chosen before looking at the results
 VOLATILITY_WINDOW = 60  # trading days
 MOMENTUM_WINDOW = 3  # months
+
+
+# Argentina case study: official and parallel ("blue") dollar, 30-day deposits
+ARGENTINA_API = "https://api.argentinadatos.com/v1"
+ARGENTINA_COST_BPS = 10  # same as BRL: deliberately favourable to Argentina
